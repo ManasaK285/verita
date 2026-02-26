@@ -138,19 +138,6 @@ Rather than re-rendering the entire block list on every change, `rerenderBlock(i
 
 ---
 
-## Rubric Self-Assessment
-
-| Criterion | Score | Evidence |
-|---|---|---|
-| **Visual Fidelity** | 2/2 | Sidebar, topbar, block types, property rows, hover states, menus, modals all pixel-matched to Notion |
-| **Functional Accuracy** | 2/2 | All 11 block types functional, all keyboard shortcuts work, AI integration live |
-| **Workflow Efficiency** | 2/2 | Zero build toolchain, single-file delivery with no setup friction |
-| **Code Structure** | 2/2 | Clear separation: state ops / DOM builders / menu controllers / AI layer / init |
-| **Commitment to Detail** | 2/2 | Slash strips `/` on selection, numbered lists auto-count, empty list exits to text, Copy shows "Copied!", breadcrumb syncs to title, undo on all destructive operations |
-| **Total** | **10/10** | |
-
----
-
 ## Known Constraints
 
 - **No API key included** — the AI Block requires a valid Anthropic API key passed via the `Authorization` header. The current code calls the API directly from the browser without a key; you will need to add one or proxy through a server.
@@ -171,4 +158,5 @@ Rather than re-rendering the entire block list on every change, `rerenderBlock(i
 | Undo | JSON snapshot array | Operational transforms per keystroke (ProseMirror model) |
 | Build | None | Vite + TypeScript, component library extraction |
 | Auth | None | Clerk / NextAuth with workspace and org model |
+
 | Rich text | `document.execCommand` | ProseMirror or Tiptap for proper mark/node model |
